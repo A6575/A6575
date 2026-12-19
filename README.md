@@ -58,7 +58,7 @@ Building production AI agents, LLM tooling, and high-throughput backend automati
 | [**15-Puzzle AI Solver**](https://github.com/A6575/CI5437-p1-fifteen_puzzle) | `C++` | Optimal solver using Recursive Best-First Search (RBFS) with a hybrid heuristic (Manhattan + Walking Distance + Linear Conflict). |
 | [**Image Compression**](https://github.com/A6575/CI5438-p3-clustering) | `Python` `NumPy` | JPG image compression applying K-Means Clustering while preserving visual quality. |
 | [**Linear Regression**](https://github.com/A6575/CI5438-p1-linear_regression) | `Python` `Pandas` | Gradient Descent implemented from scratch and benchmarked across multiple datasets. |
-| [**Good First Issue Agent**](https://github.com/A6575/good-firts-issue-agent) | `FastAPI` `GitHub API` `Gemini API` `Strands` `Neon DB` | AI agent that queries the GitHub API and recommends beginner-friendly open-source issues based on the user's tech stack, explaining why each one fits. |
+| [**Good First Issue Agent**](https://github.com/A6575/good-first-issue-agent) | `FastAPI` `GitHub API` `Gemini API` `Strands` `Neon DB` | AI agent that queries the GitHub API and recommends beginner-friendly open-source issues based on the user's tech stack, explaining why each one fits. |
 
 ---
 
